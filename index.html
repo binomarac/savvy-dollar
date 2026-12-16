@@ -196,13 +196,60 @@ footer.site a:hover{color:#fff;text-decoration:underline}
   footer.site .wrap{grid-template-columns:1fr}
   .topbar .wrap{justify-content:center;text-align:center}
 }
+/* Site gate — full-screen lock shown on first visit */
+body.gated{overflow:hidden}
+.site-gate{position:fixed;inset:0;z-index:1000;background:linear-gradient(150deg,var(--navy) 0%,var(--navy2) 60%,#1d5c43 135%);color:#fff;overflow-y:auto;display:grid;place-items:center;padding:28px 18px calc(28px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.site-gate[hidden]{display:none}
+.gate-card{width:100%;max-width:560px;text-align:center}
+.gate-brand{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:30px}
+.gate-brand .mark{width:48px;height:48px;border-radius:12px;background:#fff;color:var(--navy);display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:1.65rem;flex:none}
+.gate-brand .name{font-family:var(--serif);font-weight:700;font-size:1.6rem;letter-spacing:-.02em;text-align:left;line-height:1.1}
+.gate-brand .name span{color:var(--amber)}
+.gate-brand .tag{display:block;font-family:var(--sans);font-size:.72rem;color:#c9daec;letter-spacing:.05em;text-transform:uppercase;margin-top:2px}
+.gate-lock{width:76px;height:76px;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);display:grid;place-items:center;margin:0 auto 20px;color:var(--amber)}
+.gate-card h1{font-family:var(--serif);font-size:clamp(2rem,7vw,2.9rem);line-height:1.12;margin:0 0 14px;letter-spacing:-.01em}
+.gate-card .gate-lede{font-size:1.1rem;color:#d7e5f4;margin:0 auto 24px;max-width:30em}
+.gate-steps{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 26px;padding:0;list-style:none;font-size:.9rem;color:#dbe8f6}
+.gate-steps li{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:8px 14px}
+.gate-card .btn{max-width:480px}
+.gate-card .btn-done{margin-top:14px}
+.gate-waiting{display:none;margin:18px auto 0;color:#ffe1a1;font-weight:600;font-size:.96rem;max-width:32em}
+.site-gate.opened-wait .gate-waiting{display:block}
+.gate-fine{font-size:.82rem;color:#a9c0d8;margin:22px auto 0;max-width:38em}
+@media (max-width:480px){
+  .gate-brand{margin-bottom:24px}
+  .gate-brand .name{font-size:1.35rem}
+  .gate-card .gate-lede{font-size:1.02rem}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .card{transition:none}
 }
 </style>
 </head>
-<body>
+<body class="gated">
+<div class="site-gate" id="siteGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+  <div class="gate-card">
+    <div class="gate-brand">
+      <span class="mark" aria-hidden="true">S</span>
+      <span><span class="name">The Savvy <span>Dollar</span></span><span class="tag">Save smarter, live better</span></span>
+    </div>
+    <div class="gate-lock" aria-hidden="true">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><rect x="4" y="10" width="16" height="10" rx="2" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.4" fill="none"/></svg>
+    </div>
+    <h1 id="gateTitle">This site is locked</h1>
+    <p class="gate-lede">To enter The Savvy Dollar, watch the short video offer from our partner. When you have finished watching, come back here and unlock the site — it takes about a minute, and it keeps our guides free for everyone.</p>
+    <ul class="gate-steps">
+      <li>1 · Tap the button below</li>
+      <li>2 · Watch the video offer</li>
+      <li>3 · Return and unlock</li>
+    </ul>
+    <button class="btn btn-offer" id="gateWatchBtn" type="button">▶&nbsp; Watch the video offer to unlock</button>
+    <button class="btn btn-done" id="gateDoneBtn" type="button">I watched the video — unlock the site</button>
+    <p class="gate-waiting" id="gateWaiting">The video offer opened in a new tab. Finish watching it, then come back here and tap “I watched the video — unlock the site.”</p>
+    <p class="gate-fine">The video offer is provided by a third-party advertiser under its own terms and privacy policy. We may earn a commission when you complete it — at no extra cost to you. Once unlocked, this device will not be asked again.</p>
+  </div>
+</div>
 <div class="topbar"><div class="wrap">
   <span>Practical money guides for American households</span>
   <span>Free to read · Optional partner offers</span>
@@ -729,8 +776,43 @@ function bindArticle(a){
   }
 }
 window.addEventListener("hashchange", render);
+
+/* ---------- Site gate (first-visit lock) ---------- */
+function initGate(){
+  var gate = document.getElementById("siteGate");
+  if(!gate) return;
+  var behind = document.querySelectorAll(".topbar, header.site, main#app, footer.site");
+  function setBehindInert(on){
+    for(var i=0;i<behind.length;i++){
+      if(on){ behind[i].setAttribute("inert",""); }
+      else { behind[i].removeAttribute("inert"); }
+    }
+  }
+  if(storeGet("sd_site_unlocked") === "1"){
+    gate.parentNode.removeChild(gate);
+    document.body.classList.remove("gated");
+    return;
+  }
+  setBehindInert(true);
+  var watchBtn = document.getElementById("gateWatchBtn");
+  var doneBtn = document.getElementById("gateDoneBtn");
+  watchBtn.addEventListener("click", function(){
+    /* Same single Torox offer; tag "site-gate" identifies gate conversions. */
+    window.open(offerUrlFor("site-gate"), "_blank", "noopener");
+    gate.classList.add("opened-wait");
+  });
+  doneBtn.addEventListener("click", function(){
+    storeSet("sd_site_unlocked", "1");
+    setBehindInert(false);
+    document.body.classList.remove("gated");
+    gate.parentNode.removeChild(gate);
+    window.scrollTo(0,0);
+  });
+  try{ watchBtn.focus({preventScroll:true}); }catch(e){ watchBtn.focus(); }
+}
 visitorId();
 render();
+initGate();
 </script>
 </body>
 </html>
