@@ -238,15 +238,15 @@ body.gated{overflow:hidden}
       <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><rect x="4" y="10" width="16" height="10" rx="2" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.4" fill="none"/></svg>
     </div>
     <h1 id="gateTitle">This site is locked</h1>
-    <p class="gate-lede">To enter The Savvy Dollar, watch the short video offer from our partner. As soon as our partner confirms you finished, this page unlocks automatically — it takes about a minute, and it keeps our guides free for everyone.</p>
+    <p class="gate-lede">To enter The Savvy Dollar, complete a quick free survey signup from our partner: register, confirm your account, and complete one short survey. As soon as our partner confirms you finished, this page unlocks automatically — it takes just a few minutes, and it keeps our guides free for everyone.</p>
     <ul class="gate-steps">
       <li>1 · Tap the button below</li>
-      <li>2 · Watch the video offer</li>
+      <li>2 · Register, confirm &amp; complete one short survey</li>
       <li>3 · This page unlocks automatically</li>
     </ul>
-    <button class="btn btn-offer" id="gateWatchBtn" type="button">▶&nbsp; Watch the video offer to unlock</button>
-    <p class="gate-waiting" id="gateWaiting" role="status"><span class="spinner" aria-hidden="true"></span>Waiting for confirmation… finish the video offer and this page will unlock automatically.</p>
-    <p class="gate-fine">The video offer is provided by a third-party advertiser under its own terms and privacy policy. We may earn a commission when you complete it — at no extra cost to you. Once unlocked, this device will not be asked again.</p>
+    <button class="btn btn-offer" id="gateWatchBtn" type="button">Complete the quick survey to unlock</button>
+    <p class="gate-waiting" id="gateWaiting" role="status"><span class="spinner" aria-hidden="true"></span>Waiting for confirmation… finish registering, confirm your account, and complete the short survey, and this page will unlock automatically.</p>
+    <p class="gate-fine">The survey offer is provided by a third-party advertiser under its own terms and privacy policy. We may earn a commission when you complete it — at no extra cost to you. Once unlocked, this device will not be asked again.</p>
   </div>
 </div>
 <div class="topbar"><div class="wrap">
@@ -310,7 +310,7 @@ body.gated{overflow:hidden}
    Torox offerwall link later, replace this one value only.
    ============================================================ */
 var CONFIG = {
-  TOROX_OFFER_URL: "https://torox.io/click_track/api?offer_id=19663992&pub_id=10845&pub_app_id=12130&USER_ID=[USER_ID]&tag=[tag]",
+  TOROX_OFFER_URL: "https://torox.io/click_track/api?offer_id=19659400&pub_id=10845&pub_app_id=12130&USER_ID=[USER_ID]&tag=[tag]",
   /* Server that receives the Torox postback and confirms a real completion.
      The page polls UNLOCK_CHECK_URL?user_id=<visitorId> and unlocks only
      when it answers {"unlocked":true}. There is no manual unlock button. */
@@ -669,7 +669,7 @@ function homeHTML(activeCat){
     + '<p class="sub">We keep The Savvy Dollar free without a subscription. Instead of charging you, we partner with an offers provider: when you choose to finish an article, you complete one quick offer from a third-party advertiser, and the advertiser — not you — pays us.</p>'
     + '<div class="steps">'
     + '<div class="step"><div class="num">1</div><h3>Read the introduction free</h3><p>Every article opens with a full introduction so you can judge whether it is useful before deciding anything.</p></div>'
-    + '<div class="step"><div class="num">2</div><h3>Complete a quick offer</h3><p>Choose an offer from our partner — for example, watching short videos or trying a free service. Offers are optional and provided by third parties.</p></div>'
+    + '<div class="step"><div class="num">2</div><h3>Complete a quick free survey</h3><p>Complete our partner’s quick free survey signup: register, confirm your account, and complete one short survey. Offers are optional and provided by third parties.</p></div>'
     + '<div class="step"><div class="num">3</div><h3>Finish the article</h3><p>Once our partner confirms you completed the offer, the rest of the article unlocks automatically on this device. No account, no card, no subscription.</p></div>'
     + '</div>'
     + '<p class="disclosure"><strong>Disclosure:</strong> The Savvy Dollar may earn a commission when readers complete partner offers. Offers are provided and fulfilled by third parties under their own terms and privacy policies. Completing an offer is always optional — if you prefer not to, you can simply stop at the free introduction. See our <a href="#/disclosure">Affiliate &amp; Rewards Disclosure</a>.</p>'
@@ -687,11 +687,11 @@ function articleHTML(a){
       + '<div class="teaser prose" aria-hidden="true">'+a.body.slice(0,3).join("")+'</div>'
       + '<div class="lock-panel" id="lockPanel">'
       + '<div class="lock-icon">'+lockIcon(26)+'</div>'
-      + '<h2>Complete a quick offer to continue reading</h2>'
-      + '<p>The rest of this guide — the full step-by-step breakdown — is free once you complete one quick offer from our partner. It takes about a minute and keeps The Savvy Dollar free for everyone.</p>'
-      + '<ul class="lock-steps"><li>1 · Tap the button below</li><li>2 · Complete one offer</li><li>3 · This page unlocks automatically</li></ul>'
-      + '<button class="btn btn-offer" id="offerBtn" type="button">Complete a quick offer to unlock</button>'
-      + '<p class="waiting" id="waitingMsg" role="status"><span class="spinner" aria-hidden="true"></span>Waiting for confirmation… finish the video offer and this page will unlock automatically.</p>'
+      + '<h2>Complete a quick free survey to continue reading</h2>'
+      + '<p>The rest of this guide — the full step-by-step breakdown — is free once you complete a quick free survey signup from our partner: register, confirm your account, and complete one short survey. It takes just a few minutes and keeps The Savvy Dollar free for everyone.</p>'
+      + '<ul class="lock-steps"><li>1 · Tap the button below</li><li>2 · Register, confirm &amp; complete one short survey</li><li>3 · This page unlocks automatically</li></ul>'
+      + '<button class="btn btn-offer" id="offerBtn" type="button">Complete the quick survey to unlock</button>'
+      + '<p class="waiting" id="waitingMsg" role="status"><span class="spinner" aria-hidden="true"></span>Waiting for confirmation… finish registering, confirm your account, and complete the short survey, and this page will unlock automatically.</p>'
       + '<p class="fine">Offers are optional and provided by third-party advertisers under their own terms and privacy policies. We may earn a commission when you complete one — at no extra cost to you. Prefer not to? The introduction above is yours to keep, no strings attached.</p>'
       + '</div></div>';
   }
