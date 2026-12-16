@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a44'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<title>The Savvy Dollar — Practical Ways American Households Save More</title>
+<meta name="description" content="Straightforward, no-hype guides to grocery savings, store apps and rebates, lower home bills, affordable meals, building credit, and realistic side income.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="The Savvy Dollar">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Savvy Dollar">
+<meta property="og:title" content="The Savvy Dollar — Practical Ways American Households Save More">
+<meta property="og:description" content="No-hype guides to grocery savings, rebates, lower bills, affordable meals, credit basics, and side income.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="The Savvy Dollar">
+<meta name="twitter:description" content="Practical, honest money-saving guides for American households.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"The Savvy Dollar","description":"Practical money-saving guides for American households."}
+</script>
+<style>
+:root{
+  --navy:#0f2a44; --navy2:#163a5c; --green:#0e7c4a; --green-d:#0a633b;
+  --amber:#f2b33d; --ink:#1a2433; --muted:#5b6b7f; --line:#dde5ee;
+  --bg:#ffffff; --soft:#f2f6fa; --card:#ffffff; --lock-bg:#0f2a44;
+  --shadow:0 10px 30px rgba(15,42,68,.10); --radius:16px;
+  --serif:Georgia,'Times New Roman',Times,serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#e8eef6;--muted:#a7b6c8;--line:#2a3c52;--bg:#0c1622;--soft:#122134;--card:#122134;--shadow:0 10px 30px rgba(0,0,0,.35)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--green-d)}
+@media (prefers-color-scheme:dark){a{color:#4ade9e}}
+button{font-family:inherit;cursor:pointer;min-height:44px}
+img,svg{max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+/* Header */
+.topbar{background:var(--navy);color:#cfe0f2;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+header.site{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:20px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-height:44px}
+.brand .mark{width:44px;height:44px;border-radius:11px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:1.5rem;flex:none}
+.brand .name{font-family:var(--serif);font-weight:700;font-size:1.45rem;letter-spacing:-.02em;line-height:1.1}
+.brand .name span{color:var(--green)}
+.brand .tag{display:block;font-family:var(--sans);font-size:.72rem;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 12px;border-radius:9px;display:inline-flex;align-items:center;min-height:44px}
+nav.main a:hover{background:var(--soft)}
+nav.main a.active{color:var(--green-d);background:var(--soft)}
+@media (prefers-color-scheme:dark){nav.main a.active{color:#4ade9e}}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 62%,#1d5c43 130%);color:#fff}
+.hero .wrap{padding:56px 20px 48px;display:grid;grid-template-columns:1.5fr 1fr;gap:36px;align-items:center}
+.hero .kicker{color:var(--amber);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem;margin:0 0 12px}
+.hero h1{font-family:var(--serif);font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:0 0 16px;letter-spacing:-.01em}
+.hero p.lede{font-size:1.12rem;color:#d7e5f4;margin:0 0 24px;max-width:34em}
+.hero .cta{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#23180a;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:11px;min-height:48px}
+.hero .cta:hover{filter:brightness(1.05)}
+.hero-stats{display:grid;gap:12px}
+.hero-stats .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:16px 18px}
+.hero-stats .stat b{font-family:var(--serif);font-size:1.5rem;display:block;line-height:1.2}
+.hero-stats .stat span{color:#c9daec;font-size:.9rem}
+
+/* Sections */
+section.block{padding:44px 0 8px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.section-head h2{font-family:var(--serif);font-size:1.8rem;margin:0;letter-spacing:-.01em}
+.section-head p{color:var(--muted);margin:4px 0 0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 16px;font-weight:600;font-size:.9rem;min-height:40px}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.search{width:100%;max-width:420px;padding:12px 16px;border:1px solid var(--line);border-radius:11px;font-size:1rem;background:var(--card);color:var(--ink);min-height:48px;margin-bottom:22px}
+
+/* Cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding-bottom:36px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card .cover{display:block;aspect-ratio:16/8.2;position:relative;text-decoration:none}
+.card .cover svg{width:100%;height:100%;display:block}
+.card .cat{position:absolute;top:12px;left:12px;background:#fff;color:var(--navy);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.card .lock-badge{position:absolute;top:12px;right:12px;background:rgba(15,42,68,.88);color:#fff;font-size:.72rem;font-weight:700;padding:5px 10px;border-radius:999px;display:inline-flex;gap:5px;align-items:center;white-space:nowrap}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card h3{font-family:var(--serif);font-size:1.28rem;line-height:1.3;margin:0}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card p{color:var(--muted);margin:0;font-size:.96rem;flex:1}
+.meta{font-size:.83rem;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.meta .dot::before{content:"·";margin-right:8px}
+.read-link{font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:4px 0}
+
+/* How it works / trust */
+.how{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:20px}
+.how .wrap{padding:40px 20px}
+.how h2{font-family:var(--serif);margin:0 0 8px;font-size:1.7rem}
+.how .sub{color:var(--muted);max-width:46em;margin:0 0 24px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.step .num{width:36px;height:36px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:12px}
+.step h3{margin:0 0 6px;font-size:1.05rem}
+.step p{margin:0;color:var(--muted);font-size:.95rem}
+.disclosure{margin-top:22px;font-size:.88rem;color:var(--muted);border:1px dashed var(--line);border-radius:12px;padding:14px 16px;background:var(--card)}
+
+/* Article */
+.article-wrap{max-width:760px;margin:0 auto;padding:34px 20px 10px}
+.crumbs{font-size:.88rem;color:var(--muted);margin-bottom:16px}
+.crumbs a{text-decoration:none;font-weight:600}
+.article-wrap h1{font-family:var(--serif);font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.18;margin:10px 0 14px;letter-spacing:-.01em}
+.article-wrap .standfirst{font-size:1.15rem;color:var(--muted);margin:0 0 18px}
+.byline{display:flex;gap:12px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:24px}
+.byline .who{min-width:0}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.byline .who b{display:block;line-height:1.25}
+.byline .who span{color:var(--muted);font-size:.87rem}
+.article-cover{border-radius:var(--radius);overflow:hidden;margin-bottom:26px}
+.article-cover svg{width:100%;height:auto;display:block}
+.prose{font-size:1.07rem}
+.prose p{margin:0 0 18px}
+.prose h2{font-family:var(--serif);font-size:1.55rem;margin:34px 0 12px;line-height:1.25}
+.prose h3{font-size:1.12rem;margin:26px 0 8px}
+.prose ul{margin:0 0 18px;padding-left:22px}
+.prose li{margin-bottom:8px}
+.prose .callout{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:22px 0}
+.prose .callout p{margin:0}
+.cat-tag{display:inline-block;background:var(--soft);border:1px solid var(--line);color:var(--ink);font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+
+/* Lock panel */
+.lock{position:relative;margin:8px 0 34px}
+.lock .teaser{filter:blur(5px);opacity:.55;user-select:none;pointer-events:none;max-height:150px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent)}
+.lock-panel{background:var(--lock-bg);color:#fff;border-radius:18px;padding:30px 28px;text-align:center;box-shadow:var(--shadow);margin-top:-46px;position:relative}
+.lock-panel .lock-icon{width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;margin:0 auto 14px}
+.lock-panel h2{font-family:var(--serif);font-size:1.55rem;margin:0 0 10px;line-height:1.25}
+.lock-panel p{color:#cfdff0;margin:0 auto 20px;max-width:32em}
+.lock-steps{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none;font-size:.88rem;color:#dbe8f6}
+.lock-steps li{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:none;border-radius:12px;font-weight:800;font-size:1rem;padding:15px 26px;min-height:54px;text-decoration:none;width:100%;max-width:440px}
+.btn-offer{background:var(--amber);color:#23180a}
+.btn-offer:hover{filter:brightness(1.06)}
+.btn-done{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55);margin-top:12px}
+.btn-done:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.lock-panel .fine{font-size:.8rem;color:#a9c0d8;margin:18px auto 0;max-width:36em}
+.lock-panel .waiting{display:none;margin-top:16px;color:#ffe1a1;font-weight:600;font-size:.94rem}
+.lock-panel.opened-wait .waiting{display:block}
+.unlocked-banner{background:#e7f6ee;border:1px solid #b7e3c9;color:#0a4d2c;border-radius:12px;padding:14px 18px;margin:0 0 24px;font-weight:600}
+@media (prefers-color-scheme:dark){.unlocked-banner{background:#0f2f20;border-color:#1d5c3a;color:#9fe8c0}}
+
+/* Related + pages */
+.related{max-width:1140px;margin:0 auto;padding:10px 20px 44px}
+.related h2{font-family:var(--serif);font-size:1.6rem}
+.page{max-width:760px;margin:0 auto;padding:38px 20px 50px}
+.page h1{font-family:var(--serif);font-size:2.2rem;margin:0 0 8px}
+.page .updated{color:var(--muted);font-size:.9rem;margin-bottom:24px}
+.page h2{font-family:var(--serif);font-size:1.35rem;margin:30px 0 8px}
+.page p,.page li{color:var(--ink)}
+.page p{margin:0 0 14px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:44px 0}
+
+/* Footer */
+footer.site{background:var(--navy);color:#c9daec;margin-top:44px}
+footer.site .wrap{padding:42px 20px 30px;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px}
+footer.site .brand .name{color:#fff}
+footer.site .brand .tag{color:#9db8d4}
+footer.site p{font-size:.92rem;max-width:34em}
+footer.site h3{color:#fff;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;margin:4px 0 14px}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:4px}
+footer.site a{color:#c9daec;text-decoration:none;display:inline-flex;align-items:center;min-height:36px;padding:2px 0}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.copyright{border-top:1px solid rgba(255,255,255,.16)}
+.copyright .wrap{padding:16px 20px;font-size:.85rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero .wrap{grid-template-columns:1fr;padding:42px 20px 38px}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  footer.site .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+  .grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  header.site .wrap{flex-wrap:wrap;gap:8px}
+  nav.main{margin-left:0;width:100%}
+  nav.main a{padding:9px 10px;font-size:.92rem}
+  .brand .name{font-size:1.3rem}
+  .lock-panel{padding:26px 18px}
+  footer.site .wrap{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .card{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>Practical money guides for American households</span>
+  <span>Free to read · Optional partner offers</span>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#/" aria-label="The Savvy Dollar home">
+    <span class="mark" aria-hidden="true">S</span>
+    <span><span class="name">The Savvy <span>Dollar</span></span><span class="tag">Save smarter, live better</span></span>
+  </a>
+  <nav class="main" aria-label="Main navigation">
+    <a href="#/" data-nav="home">Home</a>
+    <a href="#/category/groceries" data-nav="groceries">Groceries</a>
+    <a href="#/category/money" data-nav="money">Money</a>
+    <a href="#/category/home" data-nav="home-cat">Home &amp; Bills</a>
+    <a href="#/about" data-nav="about">About</a>
+    <a href="#/contact" data-nav="contact">Contact</a>
+  </nav>
+</div></header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#/"><span class="mark" aria-hidden="true">S</span>
+      <span><span class="name">The Savvy Dollar</span><span class="tag">Save smarter, live better</span></span></a>
+      <p>Straightforward guides that help American households spend less on groceries, bills, and everyday essentials — without hype, pressure, or get-rich-quick promises.</p>
+    </div>
+    <div><h3>Sections</h3><ul>
+      <li><a href="#/category/groceries">Grocery Savings</a></li>
+      <li><a href="#/category/money">Money &amp; Credit</a></li>
+      <li><a href="#/category/home">Home &amp; Bills</a></li>
+      <li><a href="#/category/food">Affordable Meals</a></li>
+      <li><a href="#/category/income">Side Income</a></li>
+    </ul></div>
+    <div><h3>Company</h3><ul>
+      <li><a href="#/about">About Us</a></li>
+      <li><a href="#/contact">Contact</a></li>
+      <li><a href="#/privacy">Privacy Policy</a></li>
+      <li><a href="#/terms">Terms of Use</a></li>
+      <li><a href="#/disclosure">Affiliate &amp; Rewards Disclosure</a></li>
+    </ul></div>
+  </div>
+  <div class="copyright"><div class="wrap">
+    <span>© <span id="year"></span> The Savvy Dollar. All rights reserved.</span>
+    <span>Educational content only — not financial advice.</span>
+  </div></div>
+</footer>
+
+<script>
+/* ============================================================
+   CONFIG — OWNER: THIS IS THE ONLY PLACE YOU NEED TO EDIT.
+   TOROX_OFFER_URL is the single unlock destination for every
+   article on this site. [USER_ID] is replaced automatically
+   with a persistent random visitor ID, and [tag] with the
+   article slug, so you can see in Torox which article each
+   conversion came from. To use a different offer or your
+   Torox offerwall link later, replace this one value only.
+   ============================================================ */
+var CONFIG = {
+  TOROX_OFFER_URL: "https://torox.io/click_track/api?offer_id=19663992&pub_id=10845&pub_app_id=12130&USER_ID=[USER_ID]&tag=[tag]",
+  SITE_NAME: "The Savvy Dollar",
+  CONTACT_EMAIL: "hello@thesavvydollar.example"
+};
+
+/* ---------- Visitor ID + unlock state (localStorage) ---------- */
+function storeGet(k){ try{ return window.localStorage.getItem(k); }catch(e){ return null; } }
+function storeSet(k,v){ try{ window.localStorage.setItem(k,v); }catch(e){} }
+function visitorId(){
+  var id = storeGet("sd_visitor_id");
+  if(!id){
+    id = "v_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2,10);
+    storeSet("sd_visitor_id", id);
+  }
+  return id;
+}
+function unlockedSet(){
+  try{ return JSON.parse(storeGet("sd_unlocked") || "[]"); }catch(e){ return []; }
+}
+function isUnlocked(slug){ return unlockedSet().indexOf(slug) !== -1; }
+function markUnlocked(slug){
+  var s = unlockedSet();
+  if(s.indexOf(slug) === -1){ s.push(slug); storeSet("sd_unlocked", JSON.stringify(s)); }
+}
+function offerUrlFor(slug){
+  return CONFIG.TOROX_OFFER_URL
+    .split("[USER_ID]").join(encodeURIComponent(visitorId()))
+    .split("[tag]").join(encodeURIComponent(slug));
+}
+
+/* ---------- Cover art (inline SVG, no external images) ---------- */
+function cover(hue, glyph, label){
+  return '<svg viewBox="0 0 640 328" role="img" aria-label="'+label+'" preserveAspectRatio="xMidYMid slice">'
+    + '<defs><linearGradient id="g'+hue+'" x1="0" y1="0" x2="1" y2="1">'
+    + '<stop offset="0" stop-color="hsl('+hue+',52%,26%)"/><stop offset="1" stop-color="hsl('+(hue+38)+',55%,38%)"/></linearGradient></defs>'
+    + '<rect width="640" height="328" fill="url(#g'+hue+')"/>'
+    + '<circle cx="540" cy="40" r="150" fill="rgba(255,255,255,.10)"/>'
+    + '<circle cx="70" cy="300" r="110" fill="rgba(255,255,255,.08)"/>'
+    + '<circle cx="470" cy="280" r="60" fill="rgba(255,255,255,.07)"/>'
+    + '<text x="320" y="215" text-anchor="middle" font-family="Georgia,serif" font-size="150" font-weight="bold" fill="rgba(255,255,255,.92)">'+glyph+'</text>'
+    + '</svg>';
+}
+
+/* ---------- Articles ---------- */
+var ARTICLES = [
+{
+  slug:"cut-grocery-bill",
+  category:"Groceries", catSlug:"groceries",
+  title:"How to Cut Your Grocery Bill by $200 a Month Without Coupons",
+  standfirst:"Coupon clipping is not the only way to save. These seven habits — starting with how you plan before you ever reach the store — reliably bring a typical family's bill down.",
+  author:"Sarah Mitchell", role:"Senior Savings Editor", date:"December 10, 2026", read:"7 min read",
+  hue:150, glyph:"$",
+  intro:[
+    "<p>For most American households, groceries are the second-largest monthly expense after housing — and the one with the most wiggle room. The average family of four now spends well over $1,000 a month on food at home, yet studies of household food waste consistently find that roughly a quarter of what we buy gets thrown away. That gap between what we spend and what we actually eat is where the savings live.</p>",
+    "<p>The good news: you do not need a binder of coupons or three different store trips to capture those savings. The households that consistently spend less tend to share a handful of simple habits around planning, list-making, and how they move through the store. None of them take more than a few minutes a week.</p>",
+    "<p>Below is the exact system we recommend to readers who want to trim about $200 a month from a typical family grocery budget — roughly $50 a week — without eating worse or spending their weekends hunting deals.</p>"
+  ],
+  body:[
+    "<h2>1. Plan five dinners, not seven</h2>",
+    "<p>The single biggest driver of grocery overspending is buying food without a plan for it. But planning all seven nights backfires too: life happens, a meeting runs late, nobody feels like cooking Thursday's casserole, and the ingredients spoil. Planning five dinners leaves two flexible nights for leftovers, pantry meals, or eating out — and dramatically cuts the amount of food that dies in the crisper drawer.</p>",
+    "<p>Write the five meals on a note on your fridge. Build them around ingredients that overlap: a rotisserie chicken becomes dinner one night, chicken soup the next, and chicken salad sandwiches for lunch. Overlap is what turns a shopping list into a system.</p>",
+    "<h2>2. Shop your kitchen first</h2>",
+    "<p>Before writing a list, spend five minutes looking at what you already have. Most kitchens hide $50 to $100 of forgotten food: the half bag of rice, the frozen ground turkey, the three cans of beans. Build at least two of your five dinners around ingredients already in the house. This one habit alone often saves $30 to $40 per trip.</p>",
+    "<h2>3. Make the list — then actually follow it</h2>",
+    "<p>Impulse items are where budgets quietly bleed. Retail research has long shown that unplanned purchases can account for a third or more of a typical cart. A list is your defense, but only if you treat it as a contract. A practical rule many families use: if it is not on the list, it waits until next week. You will be surprised how rarely you still want it seven days later.</p>",
+    "<div class='callout'><p><strong>Try this:</strong> Keep a running list on your phone during the week. When you finish the milk or notice the pasta running low, add it immediately. By shopping day, the list is already 80% written.</p></div>",
+    "<h2>4. Compare unit prices, not sticker prices</h2>",
+    "<p>The bigger package is not always cheaper, and the sale tag is not always a deal. The unit price — cost per ounce, per pound, or per count — is printed on the shelf label in most states, usually in smaller type on the left side of the tag. Comparing unit prices takes two seconds and routinely saves 10–20% on pantry staples, cleaning supplies, and paper goods.</p>",
+    "<h2>5. Give store brands a fair trial</h2>",
+    "<p>Store-brand products typically cost 20–30% less than name brands, and many are made in the same facilities. You do not have to switch everything. Pick five items you buy every week — cereal, pasta, canned tomatoes, frozen vegetables, and cheese are good candidates — and try the store brand for one month. Keep the ones your family does not notice. For most households, that is at least three of the five.</p>",
+    "<h2>6. Shop once a week, and never hungry</h2>",
+    "<p>Every extra trip to the store is another chance to impulse-buy. Consolidating to one main trip per week, plus at most one small top-up for milk and produce, removes dozens of temptation moments each month. And the oldest advice is still true: shopping hungry measurably increases purchases of high-margin snack foods. Eat first, or at least have a snack in the car.</p>",
+    "<h2>7. Freeze what you cannot finish</h2>",
+    "<p>Bread, cheese, cooked rice, soup, and most raw meat freeze beautifully. The trick is freezing on day one or two, while the food is still fresh, rather than on the day it is about to expire. Label bags with the contents and date, and keep a simple list on the freezer door so food rotates instead of fossilizing.</p>",
+    "<h2>Putting it together</h2>",
+    "<p>None of these habits requires an app, a membership, or a coupon. Together — five planned dinners, a kitchen-first list, unit-price checks, selective store brands, one trip a week, and a working freezer — they are typically worth $40 to $60 a week for a family that was shopping without a system. Start with just the meal plan and the list this week; add one habit at a time and the savings will compound.</p>"
+  ]
+},
+{
+  slug:"store-apps-rebates",
+  category:"Groceries", catSlug:"groceries",
+  title:"Store Apps and Rebates: How Grocery Cashback Actually Works",
+  standfirst:"Receipt-scanning apps and store loyalty programs can return real money on shopping you already do. Here is how they work, what they are worth, and how to use them without wasting time.",
+  author:"James Carter", role:"Consumer Tech Writer", date:"December 8, 2026", read:"6 min read",
+  hue:205, glyph:"%",
+  intro:[
+    "<p>Walk into almost any American supermarket today and you will see signs encouraging you to download the store's app, clip digital coupons, and earn points. Separately, a whole category of rebate apps offers cash back for scanning your grocery receipt after you shop. Both can put real money back in your pocket — but they work very differently, and only one of them is worth most people's time.</p>",
+    "<p>This guide explains, in plain English, how grocery cashback actually works, where the money comes from, what a realistic household can expect to earn, and the simple setup that takes about fifteen minutes and then runs almost on autopilot.</p>"
+  ],
+  body:[
+    "<h2>Where the money comes from</h2>",
+    "<p>It helps to understand who is paying you. When a rebate app gives you 50 cents back on a particular brand of yogurt, that money comes from the yogurt manufacturer, not the store. Brands have always spent money to get you to try their products — paper coupons were the old way. Apps are simply a more targeted version: the brand pays only when a real purchase is verified by a receipt.</p>",
+    "<p>Store loyalty programs work the other way around. The retailer funds the discounts because your purchase history is valuable: it helps them decide what to stock, what to promote, and how to keep you from shopping at the competitor across the street. That trade — discounts in exchange for data — is worth making consciously rather than accidentally.</p>",
+    "<h2>The two systems, side by side</h2>",
+    "<h3>Store apps and digital coupons</h3>",
+    "<p>Most large chains now put their best prices behind a free loyalty account. Digital coupons are clipped in the app before you shop and apply automatically at checkout. The savings here are usually the largest single chunk available: weekly digital deals on meat, produce, and household staples can easily total $10 to $25 on a normal family shop. The catch is that you have to remember to clip them, so the winning habit is a two-minute clip session while you write your list.</p>",
+    "<h3>Receipt rebate apps</h3>",
+    "<p>Rebate apps let you earn cash back after the purchase by photographing your receipt or linking a loyalty account so purchases register automatically. Offers are mostly brand-specific — a dollar back on a particular cereal, 75 cents on a specific coffee. A household that checks offers once a week and redeems only on items already on the list typically earns $5 to $20 a month. Chasing offers for products you would not otherwise buy is how people end up spending more to 'save' more.</p>",
+    "<div class='callout'><p><strong>The golden rule:</strong> only redeem rebates on items already on your shopping list. A rebate on something you did not need is not savings — it is a discount on extra spending.</p></div>",
+    "<h2>A fifteen-minute setup that runs itself</h2>",
+    "<ul><li><strong>Minute 0–5:</strong> Install your main grocery store's app and create the free loyalty account. Turn on notifications only for weekly deals, or none at all if you prefer quiet.</li><li><strong>Minute 5–10:</strong> Choose one — just one — receipt rebate app and link your store loyalty account if it offers that option, so rebates credit without scanning.</li><li><strong>Minute 10–15:</strong> Set a weekly two-minute routine: while writing your list, clip digital coupons and star any rebates that match items already on the list.</li></ul>",
+    "<p>That is the whole system. One store app, one rebate app, two minutes a week. Adding a second or third rebate app rarely doubles earnings — the same brand offers appear everywhere — but it does double the hassle, which is why most people quit.</p>",
+    "<h2>Cashing out and common pitfalls</h2>",
+    "<p>Most rebate apps pay out via PayPal, bank transfer, or gift cards once you reach a threshold, commonly $10 or $20. Choose the payout method you will actually use, and cash out as soon as you hit the threshold rather than letting a balance sit — balances can expire after long inactivity on some platforms.</p>",
+    "<p>Watch for three traps. First, offers that require buying two or three units: only worth it for shelf-stable items you genuinely use. Second, 'any brand' offers with tiny payouts that cost more time than they return. Third, privacy: rebate apps see what you buy. If that bothers you, check the app's data settings and opt out of data sharing where offered — most allow it without affecting earnings.</p>",
+    "<h2>What it is realistically worth</h2>",
+    "<p>Combined, a disciplined household using one store app plus one rebate app on a $600–$800 monthly grocery budget typically saves $25 to $60 a month: most of it from digital coupons, the rest from rebates. That is $300 to $700 a year for about ten minutes a month of effort. It will not make anyone rich, but as hourly rates go, it is hard to beat.</p>"
+  ]
+},
+{
+  slug:"lower-home-bills",
+  category:"Home & Bills", catSlug:"home",
+  title:"9 Ways to Lower Your Home Bills This Month (No Renovation Required)",
+  standfirst:"Electricity, water, internet, subscriptions — the quiet monthly bills add up. These nine fixes take an afternoon total and can free up $100 or more every month.",
+  author:"Emily Nguyen", role:"Home & Utilities Columnist", date:"December 5, 2026", read:"7 min read",
+  hue:28, glyph:"⌂",
+  intro:[
+    "<p>Rent or mortgage gets all the attention, but for many households the real budget leak is the stack of smaller monthly bills: electricity, gas, water, internet, phones, insurance, and a tail of subscriptions nobody remembers signing up for. Individually they look harmless. Together they often total $600 to $900 a month — and a surprising share of that is negotiable, reducible, or simply unnecessary.</p>",
+    "<p>You do not need new windows or a rooftop solar array to make a dent. The nine steps below require no renovation, no landlord permission in most cases, and about one afternoon of effort in total. Work through them in order; the first three alone usually pay for the rest of your year.</p>"
+  ],
+  body:[
+    "<h2>1. Audit your subscriptions</h2>",
+    "<p>Open your last two bank and credit card statements and highlight every recurring charge. The average household now pays for four to six streaming and app subscriptions, and most people underestimate their total by half. Cancel anything you have not used in 30 days — you can always resubscribe, and services frequently offer a discount to win you back. Typical saving: $20 to $60 a month.</p>",
+    "<h2>2. Call your internet provider</h2>",
+    "<p>Internet pricing is famously negotiable, especially if your promotional rate expired. Call, mention the price new customers are offered, and ask for the retention department if the first representative cannot help. Be polite, be specific about the competing offer in your area, and be willing to set a cancellation date. Many households save $15 to $40 a month with one twenty-minute call. Repeat yearly.</p>",
+    "<h2>3. Check your phone plan against your actual usage</h2>",
+    "<p>Many people pay for unlimited premium data they never use. Check your last three months of usage in your carrier's app. If you consistently use under 10 GB, a smaller plan — or a prepaid carrier using the same towers — can cut $20 to $50 per line. Families with four lines often save over $100 a month here alone.</p>",
+    "<h2>4. Turn the water heater down</h2>",
+    "<p>Most water heaters are set to 140°F from the factory. The Department of Energy recommends 120°F for most households — hot enough for showers and dishwashers, safer for kids, and noticeably cheaper. Water heating is typically the second-largest energy cost in a home, and this five-minute adjustment can trim it by 6–10%.</p>",
+    "<div class='callout'><p><strong>Renter-friendly:</strong> Subscription audits, provider calls, LED bulbs, and thermostat schedules need no landlord permission and move with you when you do.</p></div>",
+    "<h2>5. Program the thermostat around your real life</h2>",
+    "<p>Heating and cooling are the largest slice of most utility bills. Setting the thermostat back 7–10 degrees for eight hours a day — while you sleep or are at work — can save up to 10% a year on heating and cooling, according to federal energy guidance. A basic programmable thermostat costs about $25; if you already have one, the saving is free. The key is a schedule that matches your actual routine, so nobody overrides it.</p>",
+    "<h2>6. Replace the five most-used bulbs with LEDs</h2>",
+    "<p>LEDs use about 75% less energy than incandescent bulbs and last far longer. You do not need to re-bulb the whole house at once. Replace the five fixtures that run the most hours — kitchen, living room, porch — and the rest as old bulbs die. Each heavily used bulb swapped saves roughly $5 to $10 a year.</p>",
+    "<h2>7. Hunt phantom loads</h2>",
+    "<p>Game consoles, cable boxes, chargers, and older TVs draw power even when 'off.' A single entertainment center can quietly consume 50–100 watts around the clock. Plug the cluster into a power strip and switch it off at night, or use a smart plug with a schedule. Expect $5 to $15 a month back, more in homes with several setups.</p>",
+    "<h2>8. Fix the drip, check the toilet</h2>",
+    "<p>A faucet dripping once per second wastes over 3,000 gallons a year. A silently running toilet can waste far more. The test is free: put a few drops of food coloring in the toilet tank, wait fifteen minutes without flushing, and see if color appears in the bowl. If it does, a $10 flapper replacement usually fixes it. On metered water and sewer billing, this can be $10 to $30 a month.</p>",
+    "<h2>9. Ask about budget billing and assistance programs</h2>",
+    "<p>Many utilities offer 'budget billing' that averages your costs across the year, smoothing winter and summer spikes — it does not reduce the total, but it makes planning far easier. Separately, federal and state energy assistance programs help qualifying households with heating and cooling costs, and eligibility reaches further up the income scale than most people assume. One call to your utility asking 'what programs am I eligible for?' is always worth it.</p>",
+    "<h2>The afternoon plan</h2>",
+    "<p>Saturday morning: subscription audit and cancellations. Late morning: internet and phone calls. Afternoon: water heater, thermostat schedule, bulbs, power strips, and the toilet test. By dinner, a typical household has found $80 to $180 a month — money that recurs every month without further effort, which is the best kind of saving there is.</p>"
+  ]
+},
+
+{
+  slug:"cheap-meal-ideas",
+  category:"Affordable Meals", catSlug:"food",
+  title:"12 Cheap Meal Ideas That Feed a Family for Under $10",
+  standfirst:"Dinner does not have to cost $30 to taste like dinner. Twelve proven, family-friendly meals built on inexpensive staples — each with a cost breakdown and a shortcut for busy nights.",
+  author:"Sarah Mitchell", role:"Senior Savings Editor", date:"December 2, 2026", read:"8 min read",
+  hue:8, glyph:"✦",
+  intro:[
+    "<p>With restaurant meals for a family of four now routinely topping $60 before tip, home cooking is the biggest lever most households have — but only if the meals are ones people actually want to eat. Nobody sticks with a budget built on plain rice and regret.</p>",
+    "<p>The twelve meals below share a formula: an inexpensive protein or legume base, vegetables that are cheap fresh or frozen, and enough seasoning that dinner feels like dinner. Each feeds four for under $10 at typical supermarket prices, most in about 30 minutes. Prices will vary by region and store, but the structure — build around staples, flavor generously — works everywhere.</p>"
+  ],
+  body:[
+    "<h2>The staple pantry that makes it possible</h2>",
+    "<p>Cheap meals get much easier when a few low-cost staples are always on hand: rice, pasta, dried or canned beans, lentils, oats, tortillas, eggs, frozen vegetables, canned tomatoes, onions, and potatoes. Bought in larger bags and store brands, these ingredients cost cents per serving and keep for months. With that base, you are only ever buying a protein and something fresh to complete a meal.</p>",
+    "<h2>1. Black bean and rice bowls</h2>",
+    "<p>Rice, seasoned black beans, frozen corn, salsa, and a handful of shredded cheese. Add a fried egg on top if you want it heartier. Cost: about $6 for four. The beans and rice together make a complete protein, and everyone builds their own bowl, which ends most dinner-table negotiations.</p>",
+    "<h2>2. Lentil soup with crusty bread</h2>",
+    "<p>Red lentils cook in 20 minutes with no soaking. Simmer with onion, carrot, garlic, cumin, and canned tomatoes; finish with a squeeze of lemon. Cost: about $5 for four, with leftovers. It freezes perfectly, so double it when you have time.</p>",
+    "<h2>3. Sheet-pan chicken thighs and potatoes</h2>",
+    "<p>Bone-in chicken thighs are among the cheapest meats per pound and the hardest to overcook. Toss with potato wedges, oil, paprika, and garlic powder; roast at 425°F for 40 minutes. Cost: about $9 for four. One pan, minimal washing up.</p>",
+    "<h2>4. Pasta with white beans and greens</h2>",
+    "<p>Short pasta, a can of white beans, frozen spinach or kale, garlic, chili flakes, and parmesan if you have it. Cost: about $6 for four. The bean liquid makes a silky sauce — do not drain it all away.</p>",
+    "<h2>5. Breakfast for dinner</h2>",
+    "<p>Scrambled eggs, toast, and frozen hash browns or home fries from leftover potatoes. Add fruit on the side. Cost: about $5 for four. Kids treat it as a celebration; your budget treats it as a rounding error.</p>",
+    "<h2>6. Bean and cheese quesadillas</h2>",
+    "<p>Tortillas, refried or mashed black beans, cheese, and whatever vegetables need using up. Serve with salsa and sour cream or plain yogurt. Cost: about $6 for four. Ten minutes, start to finish.</p>",
+    "<div class='callout'><p><strong>Busy-night shortcut:</strong> Cook double rice or pasta whenever you make it. Tomorrow's fried rice or pasta salad is then a ten-minute meal instead of a takeout order.</p></div>",
+    "<h2>7. Vegetable fried rice</h2>",
+    "<p>Day-old rice, frozen mixed vegetables, eggs, soy sauce, and a little sesame oil if available. Cost: about $4 for four. This is also the best use for the last cup of any leftover cooked meat or vegetables in the fridge.</p>",
+    "<h2>8. Turkey or beef chili, stretched</h2>",
+    "<p>Use half the meat the recipe calls for and double the beans. Nobody notices, the pot costs about $9 instead of $14, and the fiber keeps everyone full. Serve over rice or baked potatoes to stretch it further.</p>",
+    "<h2>9. Tuna pasta salad</h2>",
+    "<p>Pasta, two cans of tuna, frozen peas, diced onion or celery, and a dressing of mayo or Greek yogurt with mustard and lemon. Cost: about $7 for four. Make it in the morning; it is better cold and keeps two days.</p>",
+    "<h2>10. Potato and egg skillet (Spanish-style tortilla)</h2>",
+    "<p>Sliced potatoes and onion cooked slowly in oil, set with beaten eggs. Serve with a simple salad or frozen green beans. Cost: about $5 for four, and it tastes like something from a café.</p>",
+    "<h2>11. Peanut noodle stir-fry</h2>",
+    "<p>Spaghetti or rice noodles, frozen stir-fry vegetables, and a sauce of peanut butter, soy sauce, hot water, and a pinch of sugar. Cost: about $6 for four. Add a scrambled egg or leftover chicken if you like.</p>",
+    "<h2>12. Homemade pizza night</h2>",
+    "<p>Store-bought dough or flatbreads, canned tomato sauce with Italian seasoning, mozzarella, and toppings from the fridge. Cost: about $8 for four — versus $35 or more delivered. Letting kids top their own halves is entertainment included in the price.</p>",
+    "<h2>Making it a routine</h2>",
+    "<p>You do not need all twelve. Pick four your family likes and rotate them on weeknights, keeping one night for leftovers and one for a slightly bigger cook. At an average of $7 a dinner instead of $18 for a typical mid-priced home meal — or $60 eating out — the weekly difference is $40 to $150. That is the grocery budget, fixed from the dinner side.</p>"
+  ]
+},
+{
+  slug:"credit-building-basics",
+  category:"Money & Credit", catSlug:"money",
+  title:"Credit-Building Basics: How to Raise Your Score the Boring, Reliable Way",
+  standfirst:"No tricks, no credit-repair scams. How credit scores actually work, the five factors that matter, and a realistic 6-to-12-month plan to build or rebuild credit.",
+  author:"David Okafor", role:"Personal Finance Writer", date:"November 28, 2026", read:"8 min read",
+  hue:255, glyph:"▲",
+  intro:[
+    "<p>A good credit score quietly saves you money everywhere: lower interest on car loans and mortgages, smaller deposits on apartments and utilities, and better insurance rates in many states. A poor score does the opposite, taxing almost every financial decision. The difference between a 620 and a 740 score on a typical auto loan can be thousands of dollars over the life of the loan.</p>",
+    "<p>The credit-repair industry would like you to believe raising a score requires secret techniques. It does not. Scores are built from a small number of well-understood factors, and the reliable path — boring as it sounds — works for almost everyone who follows it consistently for six to twelve months.</p>",
+    "<p><em>This article is educational information, not personalized financial advice. If you are dealing with collections, lawsuits, or overwhelming debt, a nonprofit credit counselor (look for NFCC member agencies) can review your situation for free or at low cost.</em></p>"
+  ],
+  body:[
+    "<h2>How your score is actually calculated</h2>",
+    "<p>The most widely used scores (FICO scores, ranging from 300 to 850) are built from five categories. Knowing the weights tells you where to focus:</p>",
+    "<ul><li><strong>Payment history — 35%.</strong> Whether you pay on time. This is the single biggest factor, and one 30-day late payment can drop a good score by 60–100 points.</li><li><strong>Amounts owed / utilization — 30%.</strong> How much of your available revolving credit you are using. Lower is better; under 30% is good, under 10% is ideal.</li><li><strong>Length of credit history — 15%.</strong> The age of your oldest account and the average age of all accounts. This one simply rewards patience.</li><li><strong>Credit mix — 10%.</strong> Having both revolving credit (cards) and installment loans (auto, student) helps slightly.</li><li><strong>New credit — 10%.</strong> Recent applications and newly opened accounts. Each hard inquiry typically costs a few points for a few months.</li></ul>",
+    "<h2>Step 1: See where you stand — for free</h2>",
+    "<p>You are entitled to free copies of your credit reports from all three bureaus (Equifax, Experian, TransUnion) at AnnualCreditReport.com — the federally authorized site. Read them for errors: accounts that are not yours, payments marked late that were on time, debts that should have aged off. Errors are common enough that checking is always worth it, and disputing a genuine error is free and can move a score quickly.</p>",
+    "<h2>Step 2: Never miss a payment again</h2>",
+    "<p>Because payment history dominates your score, automation is your best friend. Set every account to autopay at least the minimum due — you can always pay extra manually. If cash flow is tight, call lenders before you miss: many offer hardship programs, due-date changes, or deferrals that protect your record, but only if you ask in advance.</p>",
+    "<div class='callout'><p><strong>Already have a late payment?</strong> Its impact fades with time, especially once you stack 12+ months of on-time payments after it. The best repair is a clean recent record.</p></div>",
+    "<h2>Step 3: Bring utilization down</h2>",
+    "<p>If your cards are near their limits, paying balances down is usually the fastest legitimate score improvement available — utilization is recalculated as new balances are reported, often within one billing cycle. Two tactics help: pay before the statement closing date (the balance reported is usually the statement balance), and consider asking for a credit-limit increase, which lowers utilization without new debt — as long as you do not spend the extra room.</p>",
+    "<h2>Step 4: If you have little or no credit, start small</h2>",
+    "<p>For thin or damaged credit files, two tools work well. A <strong>secured credit card</strong> requires a refundable deposit that becomes your limit; use it for one small recurring bill, autopay in full, and after 6–12 months many issuers graduate you to an unsecured card and return the deposit. A <strong>credit-builder loan</strong> from a credit union holds the borrowed amount in savings while you make payments that get reported — you build history and end with savings.</p>",
+    "<p>Becoming an authorized user on a trusted family member's long-standing, well-managed card can also help, since that account's history may appear on your report. Only do this with someone whose habits you fully trust — their missed payment becomes your problem too.</p>",
+    "<h2>What to avoid</h2>",
+    "<ul><li><strong>Credit-repair companies charging upfront fees.</strong> They cannot legally remove accurate negative information, and anything they dispute, you can dispute yourself for free.</li><li><strong>Closing your oldest card</strong> to 'simplify' — it can shorten your history and raise utilization at the same time.</li><li><strong>Opening several cards at once</strong> for sign-up bonuses while rebuilding. Each inquiry and new account works against you in the short term.</li><li><strong>Paying a collection without a plan.</strong> Rules have changed and many paid collections now affect scores less or are removed by newer scoring models, but get any agreement in writing first.</li></ul>",
+    "<h2>A realistic timeline</h2>",
+    "<p>With on-time payments, utilization under 30%, and no new applications, many people rebuilding from the low 600s see meaningful gains within three to six months and reach the high 600s or low 700s within a year. Starting from no credit at all, six months of a secured card used lightly typically produces a score in the high 600s. It is not fast, but it is predictable — and unlike the shortcuts sold online, it actually works.</p>"
+  ]
+},
+{
+  slug:"realistic-side-income",
+  category:"Side Income", catSlug:"income",
+  title:"Realistic Side Income Ideas for People With a Full-Time Job",
+  standfirst:"Forget passive-income fantasies. Seven side income options that fit around a day job, what they actually pay per hour, and how to pick the one you will still be doing in three months.",
+  author:"James Carter", role:"Consumer Tech Writer", date:"November 24, 2026", read:"7 min read",
+  hue:95, glyph:"+",
+  intro:[
+    "<p>Search for side income ideas and you will find two kinds of lists: fantasies about earning six figures from a laptop on a beach, and grind-it-out suggestions that pay less than minimum wage once you count the hours. Neither is much use to someone with a full-time job, a family, and maybe five to ten spare hours a week.</p>",
+    "<p>This guide takes a different approach. Each idea below includes a realistic hourly range, the startup cost, and — most importantly — who it actually suits. The best side income is not the one with the highest theoretical ceiling; it is the one that matches skills and time you already have, so you are still doing it three months from now.</p>"
+  ],
+  body:[
+    "<h2>First, the math that matters</h2>",
+    "<p>Judge every idea by effective hourly pay: total earnings divided by <em>all</em> hours, including driving, messaging clients, and bookkeeping. Also remember that side income is taxable. As a rule of thumb, set aside 20–25% of what you earn for taxes, and if you expect to owe $1,000 or more for the year, look into quarterly estimated payments so April does not bring a surprise bill. Keeping a simple spreadsheet from day one makes this painless.</p>",
+    "<h2>1. Sell a skill you already use at work</h2>",
+    "<p>Bookkeeping, writing, design, spreadsheets, tutoring, translation, home repair — skills your employer already pays for are the fastest route to decent hourly rates, because you skip the learning curve. Freelance platforms make finding first clients easier, though they take a cut; local businesses and word of mouth pay better over time. Realistic range: $25–$75/hour depending on skill. Startup cost: near zero. Best for: anyone with a marketable professional or trade skill.</p>",
+    "<h2>2. Weekend local services</h2>",
+    "<p>Yard work, snow removal, moving help, furniture assembly, house cleaning, and handyman tasks remain stubbornly local and in demand. Neighbors pay for reliability more than perfection. Two or three regular clients can mean $300–$600 a month for a few Saturday hours. Realistic range: $20–$45/hour. Startup cost: basic tools you may already own. Best for: people who prefer physical work and instant, local payment.</p>",
+    "<h2>3. Reselling with a specialty</h2>",
+    "<p>General thrift-store flipping is crowded, but specialists do well: vintage clothing in a particular era, used textbooks, refurbished electronics, collectible sneakers, quality tools. The edge comes from knowing what things are worth better than the seller does. Realistic range: $15–$40/hour once you know your niche; the first month is mostly learning. Startup cost: $100–$300 of inventory. Best for: patient bargain hunters who enjoy the hunt.</p>",
+    "<div class='callout'><p><strong>Reality check:</strong> Surveys, receipt-scanning, and similar micro-task apps are fine for spare minutes, but they typically pay $1–$4 an hour. Treat them as pocket money, never as an income plan — and never pay a fee to join any program that promises earnings.</p></div>",
+    "<h2>4. Pet sitting and dog walking</h2>",
+    "<p>Pet care is one of the few gig categories where trust commands a premium and repeat clients are the norm. A couple of regular dog-walking clients near your home or workplace, plus occasional weekend pet sitting, can bring $200–$500 a month. Realistic range: $15–$30/hour. Startup cost: essentially zero; reviews are your currency. Best for: animal lovers with a predictable schedule.</p>",
+    "<h2>5. Renting out what you already own</h2>",
+    "<p>A spare parking space in a dense city, storage space in a garage, a pickup truck on weekends, camera or tool rentals — asset rental is the closest thing to genuinely low-effort income, because the asset does the work. Earnings vary wildly by location: a city parking spot might fetch $150–$300 a month, a rural storage corner $40. Check your lease, HOA rules, and insurance before listing anything. Best for: people with space or equipment sitting idle.</p>",
+    "<h2>6. Seasonal and event work</h2>",
+    "<p>Tax-season support, holiday retail, stadium and concert staffing, wedding-season serving, election work — seasonal gigs pay modestly but are time-boxed, which suits people who cannot commit year-round. They are also a clean way to fund a specific goal, like a vacation or a debt payoff, with a known end date. Realistic range: $15–$25/hour. Best for: people who want income in bursts, not forever.</p>",
+    "<h2>7. Teaching what you know, in person</h2>",
+    "<p>Music lessons, language conversation, swim coaching, test prep, cooking classes for small groups — in-person teaching pays far better than most online course schemes because parents and adult learners pay for attention and accountability. One evening a week with two or three students can be $240–$600 a month. Realistic range: $30–$60/hour. Best for: anyone with a teachable skill and patience.</p>",
+    "<h2>How to choose</h2>",
+    "<p>Pick based on three questions. What can I start this week with what I already have? What fits the hours I genuinely have — not the hours I wish I had? And what would I still tolerate on a tired Thursday evening? The idea that wins on all three beats the highest-paying idea you will quit by February. Start with one, give it ninety days, track your real hourly rate, and only then decide whether to scale it, swap it, or stop.</p>"
+  ]
+}
+];
+
+/* ---------- Rendering ---------- */
+var app = document.getElementById("app");
+document.getElementById("year").textContent = new Date().getFullYear();
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+function initials(name){ return name.split(" ").map(function(w){return w[0];}).join(""); }
+function lockIcon(size){
+  return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.4" fill="none"/></svg>';
+}
+function cardHTML(a){
+  var unlocked = isUnlocked(a.slug);
+  return '<article class="card">'
+    + '<a class="cover" href="#/article/'+a.slug+'" aria-label="Read: '+esc(a.title)+'">'
+    + cover(a.hue, a.glyph, a.category+" illustration")
+    + '<span class="cat">'+a.category+'</span>'
+    + '<span class="lock-badge">'+(unlocked ? "Unlocked" : lockIcon(12)+" Free intro")+'</span></a>'
+    + '<div class="body"><h3><a href="#/article/'+a.slug+'">'+esc(a.title)+'</a></h3>'
+    + '<p>'+esc(a.standfirst)+'</p>'
+    + '<div class="meta"><span>By '+a.author+'</span><span class="dot">'+a.date+'</span><span class="dot">'+a.read+'</span></div>'
+    + '<a class="read-link" href="#/article/'+a.slug+'">Read the article <span aria-hidden="true">→</span></a>'
+    + '</div></article>';
+}
+var CATEGORIES = [
+  {slug:"all", label:"All articles"},
+  {slug:"groceries", label:"Groceries"},
+  {slug:"money", label:"Money & Credit"},
+  {slug:"home", label:"Home & Bills"},
+  {slug:"food", label:"Affordable Meals"},
+  {slug:"income", label:"Side Income"}
+];
+function homeHTML(activeCat){
+  var list = ARTICLES.filter(function(a){ return !activeCat || activeCat==="all" || a.catSlug===activeCat; });
+  var chips = CATEGORIES.map(function(c){
+    var on = (activeCat||"all")===c.slug;
+    return '<button class="chip" data-cat="'+c.slug+'" aria-pressed="'+on+'">'+c.label+'</button>';
+  }).join("");
+  return '<section class="hero"><div class="wrap"><div>'
+    + '<p class="kicker">The Savvy Dollar Magazine</p>'
+    + '<h1>Spend less on the things you buy every week.</h1>'
+    + '<p class="lede">Honest, practical guides to grocery savings, rebates, lower bills, affordable meals, credit basics, and realistic side income — written for American households, without the hype.</p>'
+    + '<a class="cta" href="#latest">Browse the latest guides <span aria-hidden="true">↓</span></a></div>'
+    + '<div class="hero-stats">'
+    + '<div class="stat"><b>'+ARTICLES.length+' in-depth guides</b><span>Researched, original, and free to start reading</span></div>'
+    + '<div class="stat"><b>No paywall, no sign-up</b><span>Read the introduction of every article free</span></div>'
+    + '<div class="stat"><b>Optional partner offers</b><span>Finish an article by completing a quick third-party offer</span></div>'
+    + '</div></div></section>'
+    + '<section class="block wrap" id="latest"><div class="section-head"><div>'
+    + '<h2>'+(activeCat && activeCat!=="all" ? CATEGORIES.filter(function(c){return c.slug===activeCat;})[0].label : "Latest guides")+'</h2>'
+    + '<p>Start reading free. To finish an article, complete one quick partner offer — it keeps the magazine free for everyone.</p></div></div>'
+    + '<div class="filters" role="group" aria-label="Filter by category">'+chips+'</div>'
+    + '<input class="search" id="search" type="search" placeholder="Search guides… e.g. grocery, credit, bills" aria-label="Search guides">'
+    + '<div class="grid" id="grid">'+list.map(cardHTML).join("")+'</div></section>'
+    + '<section class="how"><div class="wrap"><h2>How reading works here</h2>'
+    + '<p class="sub">We keep The Savvy Dollar free without a subscription. Instead of charging you, we partner with an offers provider: when you choose to finish an article, you complete one quick offer from a third-party advertiser, and the advertiser — not you — pays us.</p>'
+    + '<div class="steps">'
+    + '<div class="step"><div class="num">1</div><h3>Read the introduction free</h3><p>Every article opens with a full introduction so you can judge whether it is useful before deciding anything.</p></div>'
+    + '<div class="step"><div class="num">2</div><h3>Complete a quick offer</h3><p>Choose an offer from our partner — for example, watching short videos or trying a free service. Offers are optional and provided by third parties.</p></div>'
+    + '<div class="step"><div class="num">3</div><h3>Finish the article</h3><p>Come back, confirm completion, and the rest of the article unlocks on this device. No account, no card, no subscription.</p></div>'
+    + '</div>'
+    + '<p class="disclosure"><strong>Disclosure:</strong> The Savvy Dollar may earn a commission when readers complete partner offers. Offers are provided and fulfilled by third parties under their own terms and privacy policies. Completing an offer is always optional — if you prefer not to, you can simply stop at the free introduction. See our <a href="#/disclosure">Affiliate &amp; Rewards Disclosure</a>.</p>'
+    + '</div></section>';
+}
+function articleHTML(a){
+  var unlocked = isUnlocked(a.slug);
+  var related = ARTICLES.filter(function(x){ return x.slug!==a.slug; }).slice(0,3);
+  var lockBlock = "";
+  if(unlocked){
+    lockBlock = '<div class="unlocked-banner">✓ Full article unlocked on this device. Happy reading — and thank you for supporting free content.</div>'
+      + '<div class="prose">'+a.body.join("")+'</div>';
+  } else {
+    lockBlock = '<div class="lock" id="lock">'
+      + '<div class="teaser prose" aria-hidden="true">'+a.body.slice(0,3).join("")+'</div>'
+      + '<div class="lock-panel" id="lockPanel">'
+      + '<div class="lock-icon">'+lockIcon(26)+'</div>'
+      + '<h2>Complete a quick offer to continue reading</h2>'
+      + '<p>The rest of this guide — the full step-by-step breakdown — is free once you complete one quick offer from our partner. It takes about a minute and keeps The Savvy Dollar free for everyone.</p>'
+      + '<ul class="lock-steps"><li>1 · Tap the button below</li><li>2 · Complete one offer</li><li>3 · Return and unlock</li></ul>'
+      + '<button class="btn btn-offer" id="offerBtn" type="button">Complete a quick offer to unlock</button>'
+      + '<button class="btn btn-done" id="doneBtn" type="button">I completed the offer — unlock the article</button>'
+      + '<p class="waiting" id="waitingMsg">Offer opened in a new tab. When you have finished it, come back here and tap “I completed the offer.”</p>'
+      + '<p class="fine">Offers are optional and provided by third-party advertisers under their own terms and privacy policies. We may earn a commission when you complete one — at no extra cost to you. Prefer not to? The introduction above is yours to keep, no strings attached.</p>'
+      + '</div></div>';
+  }
+  return '<article class="article-wrap">'
+    + '<p class="crumbs"><a href="#/">Home</a> › <a href="#/category/'+a.catSlug+'">'+a.category+'</a></p>'
+    + '<span class="cat-tag">'+a.category+'</span>'
+    + '<h1>'+esc(a.title)+'</h1>'
+    + '<p class="standfirst">'+esc(a.standfirst)+'</p>'
+    + '<div class="byline"><span class="avatar" aria-hidden="true">'+initials(a.author)+'</span>'
+    + '<span class="who"><b>'+a.author+'</b><span>'+a.role+' · '+a.date+' · '+a.read+'</span></span></div>'
+    + '<div class="article-cover">'+cover(a.hue, a.glyph, a.category+" illustration")+'</div>'
+    + '<div class="prose">'+a.intro.join("")+'</div>'
+    + lockBlock
+    + '</article>'
+    + '<section class="related"><h2>More guides you may like</h2><div class="grid">'+related.map(cardHTML).join("")+'</div></section>';
+}
+var PAGES = {
+  about:{title:"About The Savvy Dollar", html:
+    "<p>The Savvy Dollar is an independent consumer-savings magazine for American households. We publish practical, researched guides on the expenses that shape a family budget: groceries, household bills, everyday meals, credit, and earning a little extra on the side.</p>"
+    +"<h2>Our editorial promise</h2><p>No hype, no get-rich-quick schemes, and no disguised sales pitches. When we recommend a strategy, we explain how it works, what it realistically returns, and where the catches are. When a topic touches regulated areas like credit or taxes, we say so and point readers to qualified, nonprofit help.</p>"
+    +"<h2>How we are funded</h2><p>Reading our introductions is free, and we do not sell subscriptions. To finish an article, readers may complete a quick offer from a third-party partner; the advertiser pays us a commission. That model keeps the magazine free while keeping our advice independent — partners never review or approve our articles. Full details are in our <a href='#/disclosure'>Affiliate &amp; Rewards Disclosure</a>.</p>"
+    +"<h2>Corrections</h2><p>Spot an error or an outdated figure? Tell us via the <a href='#/contact'>contact page</a> and we will review and correct it.</p>"},
+  contact:{title:"Contact Us", html:
+    "<p>Questions, corrections, or a topic you would like us to cover? We read every message.</p>"
+    +"<h2>Email</h2><p><a href='mailto:"+CONFIG.CONTACT_EMAIL+"'>"+CONFIG.CONTACT_EMAIL+"</a></p>"
+    +"<h2>About partner offers</h2><p>Offers shown to unlock articles are provided by third-party advertisers. For questions about a specific offer — including its terms, eligibility, or any charge — please contact that advertiser directly using the details on the offer page, as we do not operate or fulfill offers ourselves.</p>"
+    +"<h2>Response time</h2><p>We aim to reply within 3–5 business days.</p>"},
+  privacy:{title:"Privacy Policy", html:
+    "<p>This policy explains what information The Savvy Dollar collects and how it is used. It is written in plain language; if anything is unclear, contact us.</p>"
+    +"<h2>What we collect</h2><p>We do not require an account and we do not ask for your name, address, or payment details. To make article unlocking work, this site stores two small items in your browser's local storage: a random visitor ID (so our offers partner can attribute a completed offer) and a list of articles you have unlocked on this device. These stay on your device and can be cleared at any time by clearing your browser's site data.</p>"
+    +"<h2>Partner offers</h2><p>When you tap the unlock button, you leave this site and visit our offers partner and the advertiser you choose. Those third parties collect information under their own privacy policies — for example, to verify that an offer was completed. We recommend reviewing the privacy policy shown on any offer before participating. We receive confirmation that an offer was completed, not your personal details from the advertiser.</p>"
+    +"<h2>Cookies and analytics</h2><p>This site does not set advertising cookies of its own. Third-party offer pages may set their own cookies as described in their policies.</p>"
+    +"<h2>Children</h2><p>This site is intended for adults and is not directed at children under 13.</p>"
+    +"<h2>Your choices</h2><p>Completing offers is always optional. You may read every article introduction without providing any information, and you may clear locally stored data at any time through your browser settings.</p>"
+    +"<h2>Changes</h2><p>If this policy changes, the updated version will be posted on this page with a new date.</p>"},
+  terms:{title:"Terms of Use", html:
+    "<p>By using The Savvy Dollar, you agree to these terms.</p>"
+    +"<h2>Educational content</h2><p>Articles are general educational information, not personalized financial, tax, legal, or medical advice. Figures and prices are examples that vary by location and over time. Always verify details before making financial decisions, and consider consulting a qualified professional for your situation.</p>"
+    +"<h2>Partner offers</h2><p>Offers presented to unlock articles are provided by third parties. Eligibility, requirements, and rewards are governed solely by the advertiser's and offers partner's terms. We do not guarantee that any particular offer will be available to you or that completion will be credited by the partner; if you believe an offer was completed but not credited, contact the offers partner with your completion details.</p>"
+    +"<h2>Acceptable use</h2><p>You agree not to misuse the site, attempt to interfere with its operation, or use automated means to access content in bulk. Article content is owned by The Savvy Dollar and may not be republished without permission; short quotations with attribution and a link are welcome.</p>"
+    +"<h2>Liability</h2><p>The site is provided 'as is.' To the extent permitted by law, we are not liable for losses arising from reliance on article content or from third-party offers.</p>"},
+  disclosure:{title:"Affiliate & Rewards Disclosure", html:
+    "<p>Transparency matters to us, so here is exactly how The Savvy Dollar makes money.</p>"
+    +"<h2>Partner offers</h2><p>When you complete an offer through our offers partner to unlock an article, the advertiser pays us a commission. This costs you nothing extra. Offers are optional: every article introduction is free, and you may stop there.</p>"
+    +"<h2>Independence</h2><p>Advertisers and our offers partner do not write, review, or approve our articles, and completing an offer is never required to read our introductions. Our recommendations are based on usefulness to readers, not on commission rates.</p>"
+    +"<h2>Third-party terms</h2><p>Each offer has its own eligibility rules and terms set by the advertiser. Read them before participating, especially for any offer involving a trial, subscription, or payment details. If an offer asks for payment information, make sure you understand what you are agreeing to and how to cancel.</p>"
+    +"<h2>Questions</h2><p>Anything unclear? Reach us via the <a href='#/contact'>contact page</a>.</p>"}
+};
+function pageHTML(key){
+  var p = PAGES[key];
+  return '<div class="page"><h1>'+p.title+'</h1><p class="updated">Last updated: December 16, 2026</p>'+p.html+'</div>';
+}
+
+/* ---------- Router ---------- */
+function setNav(key){
+  var links = document.querySelectorAll("nav.main a");
+  for(var i=0;i<links.length;i++){
+    links[i].classList.toggle("active", links[i].getAttribute("data-nav")===key);
+  }
+}
+function render(){
+  var hash = window.location.hash || "#/";
+  var parts = hash.replace(/^#\//,"").split("/");
+  window.scrollTo(0,0);
+  if(parts[0]==="" || parts[0]==="category"){
+    var cat = parts[0]==="category" ? parts[1] : "all";
+    app.innerHTML = homeHTML(cat);
+    setNav(cat==="groceries"?"groceries":cat==="money"?"money":cat==="home"?"home-cat":"home");
+    bindHome(cat);
+  } else if(parts[0]==="article"){
+    var a = ARTICLES.filter(function(x){ return x.slug===parts[1]; })[0];
+    if(!a){ app.innerHTML = '<div class="page"><h1>Article not found</h1><p><a href="#/">Back to the homepage</a></p></div>'; return; }
+    document.title = a.title + " — The Savvy Dollar";
+    app.innerHTML = articleHTML(a);
+    setNav("");
+    bindArticle(a);
+  } else if(PAGES[parts[0]]){
+    document.title = PAGES[parts[0]].title + " — The Savvy Dollar";
+    app.innerHTML = pageHTML(parts[0]);
+    setNav(parts[0]);
+  } else {
+    app.innerHTML = '<div class="page"><h1>Page not found</h1><p><a href="#/">Back to the homepage</a></p></div>';
+  }
+  if(parts[0]===""||parts[0]==="category"){
+    document.title = "The Savvy Dollar — Practical Ways American Households Save More";
+  }
+}
+function bindHome(activeCat){
+  var chips = app.querySelectorAll(".chip");
+  for(var i=0;i<chips.length;i++){
+    chips[i].addEventListener("click", function(){
+      var c = this.getAttribute("data-cat");
+      window.location.hash = c==="all" ? "#/" : "#/category/"+c;
+    });
+  }
+  var search = document.getElementById("search");
+  var grid = document.getElementById("grid");
+  if(search && grid){
+    search.addEventListener("input", function(){
+      var q = search.value.trim().toLowerCase();
+      var list = ARTICLES.filter(function(a){
+        var inCat = !activeCat || activeCat==="all" || a.catSlug===activeCat;
+        var inQ = !q || (a.title+" "+a.standfirst+" "+a.category).toLowerCase().indexOf(q)!==-1;
+        return inCat && inQ;
+      });
+      grid.innerHTML = list.length ? list.map(cardHTML).join("")
+        : '<p class="empty">No guides match your search yet. Try “grocery”, “credit”, or “bills”.</p>';
+    });
+  }
+}
+function bindArticle(a){
+  var offerBtn = document.getElementById("offerBtn");
+  var doneBtn = document.getElementById("doneBtn");
+  if(offerBtn){
+    offerBtn.addEventListener("click", function(){
+      /* Opens the single Torox offer with this visitor's ID and the article slug as tag. */
+      window.open(offerUrlFor(a.slug), "_blank", "noopener");
+      var panel = document.getElementById("lockPanel");
+      if(panel) panel.classList.add("opened-wait");
+    });
+  }
+  if(doneBtn){
+    doneBtn.addEventListener("click", function(){
+      markUnlocked(a.slug);
+      render();
+      var banner = app.querySelector(".unlocked-banner");
+      if(banner) banner.scrollIntoView({behavior:"smooth", block:"center"});
+    });
+  }
+}
+window.addEventListener("hashchange", render);
+visitorId();
+render();
+</script>
+</body>
+</html>
